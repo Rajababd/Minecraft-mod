@@ -1,0 +1,1 @@
+{"format_version":"1.20.10","minecraft:recipe_shapeless":{"description":{"identifier":"vymw:w0yq9kh"},"tags":["crafting_table"],"ingredients":[{"item":"minecraft:compass"},{"item":"minecraft:paper"}],"unlock":[{"item":"minecraft:compass"}],"result":{"item":"vymw:w0yq9kh","count":1}}}
